@@ -1,0 +1,74 @@
+Lab 4 sample outputs
+
+> python basic_functions.py
+Hello, Shaine! Welcome!
+Hello! Welcome!
+7 + 3 = 10
+4 is even: True
+7 is even: False
+
+> python calc_with_functions.py
+Inputs entered in order: 7, 3, +
+Enter the first number: Enter the second number: Choose an operation (+, -, *, /): 7 + 3 = 10
+
+> python calc_with_functions.py
+Inputs entered in order: 7, 3, -
+Enter the first number: Enter the second number: Choose an operation (+, -, *, /): 7 - 3 = 4
+
+> python calc_with_functions.py
+Inputs entered in order: 2.5, 4, *
+Enter the first number: Enter the second number: Choose an operation (+, -, *, /): 2.5 * 4 = 10
+
+> python calc_with_functions.py
+Inputs entered in order: 7, 2, /
+Enter the first number: Enter the second number: Choose an operation (+, -, *, /): 7 / 2 = 3.5
+
+> python calc_with_functions.py
+Inputs entered in order: 7, 0, /
+Enter the first number: Enter the second number: Choose an operation (+, -, *, /): Error: Cannot divide by zero.
+
+> python calc_with_functions.py
+Inputs entered in order: abc
+Enter the first number: Error: Enter two valid numbers.
+
+> python calc_with_functions.py
+Inputs entered in order: 7, abc
+Enter the first number: Enter the second number: Error: Enter two valid numbers.
+
+> python calc_with_functions.py
+Inputs entered in order: 7, 3, %
+Enter the first number: Enter the second number: Choose an operation (+, -, *, /): Error: Choose +, -, *, or /.
+
+> python calc_with_functions.py
+Inputs entered in order: nan, 3
+Enter the first number: Enter the second number: Error: Enter two finite numbers.
+
+> python tuples_dicts.py
+First month: January
+Last month: December
+Tuples are immutable, error: 'tuple' object does not support item assignment
+
+Student grades after adding Jordan:
+Alice: 88
+Marcus: 92
+Priya: 85
+Jordan: 94
+Updated grade for Alice: 90
+
+Final student grades:
+Alice: 90
+Marcus: 92
+Priya: 85
+Jordan: 94
+
+> python data_processing.py
+The average grade for Math is 85.2
+The average grade for Science is 92.0
+No grades are available for History.
+
+> python exception_demo.py
+10 / 2 = 5
+Division operation completed
+Division error: Cannot divide by zero
+Division operation completed
+Conversion error (ValueError): invalid literal for int() with base 10: 'abc'
